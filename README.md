@@ -10,6 +10,7 @@
 
 | Result | How |
 |---|---|
+| Hyundai ranked **#1 nationally** in JD Power CSI, two years running | Led the dealer improvement plan: right-first-time repairs, easier service booking, work explanation and vehicle pickup |
 | Warranty claim rejection cut from **6% to 1%** | Lean Six Sigma (DMAIC) and SPC, on about 3,700 claims a month |
 | Job-card processing cut from **20 to 7 minutes** | Led an Oracle-based CRM rollout to 98% adoption |
 | About **7,000 customers a month** added to the service base | Regression forecasting used for targeted follow-up |
@@ -30,6 +31,8 @@ How could a UAE fuel retailer restart its non-fuel growth? This story links four
 
 ### [Dealer aftersales copilot](https://github.com/Abhiscience/dealer-service-app)
 A Python and Streamlit app that flags unbilled repairs, dead stock, bodyshop delays, missed delivery promises and customers likely to give a poor score. Each flag comes with a recommended action.
+
+<a href="https://github.com/Abhiscience/dealer-service-app"><img src="https://raw.githubusercontent.com/Abhiscience/dealer-service-app/main/docs/images/results.png" width="720" alt="Dealer app results on sample data: leakage value, leakage rate and urgent actions"></a>
 
 ### [GCC market entry analysis](https://github.com/Abhiscience/dubai-machines-market-entry)
 An MBA consultancy project that I led as Engagement Manager in a team of five. It combines UN trade data, forecasting and a market-entry simulation for Saudi Arabia and Qatar.
