@@ -4,7 +4,7 @@
 
 13+ years at Maruti Suzuki and Hyundai, most recently across a network of 35 dealers and 235 touchpoints. Mechanical engineer (VIT Vellore), MBA with Distinction (Curtin University Dubai). Based in Dubai and available now.
 
-[Live CV](https://abhiscience.github.io/dubai-machines-market-entry/live-cv/) · [LinkedIn](https://www.linkedin.com/in/abhisharma16) · [Email](mailto:abhinavzsharma2009@gmail.com)
+[Live CV](https://abhiscience.github.io/) · [LinkedIn](https://www.linkedin.com/in/abhisharma16) · [Email](mailto:abhinavzsharma2009@gmail.com)
 
 ## Results from the job
 
